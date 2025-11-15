@@ -4,7 +4,8 @@ import Navigation from "@/components/Navigation";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, ResponsiveContainer, Legend } from "recharts";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { GlowingEffect } from "@/components/ui/glowing-effect";
-import { Zap, Target, Award, Shield, Palette } from "lucide-react";
+import { ParticleButton } from "@/components/ui/particle-button";
+import { Zap, Target, Award, Shield } from "lucide-react";
 import { cn } from "@/lib/utils";
 const chartData = [{
   name: "Q1",
@@ -89,8 +90,6 @@ const About = () => {
             <FeatureCard animRef={card1Ref} icon={<Zap className="h-5 w-5 text-white" />} title="Efficient" description="Streamlined to your specifications" />
             <FeatureCard animRef={card2Ref} icon={<Target className="h-5 w-5 text-white" />} title="Effective" description="We don't just offer webs. We offer identity." />
             <FeatureCard animRef={card3Ref} icon={<Award className="h-5 w-5 text-white" />} title="Exceptional" description="Committed to your success" />
-            
-            <FeatureCard icon={<Palette className="h-5 w-5 text-white" />} title="UI/UX designs" description="Creating intuitive and engaging experiences that delight users" />
           </ul>
         </section>
 
@@ -135,9 +134,13 @@ const About = () => {
             See it in action !
           </h2>
           <Link to="/services#services">
-            <button className="bg-white text-black px-[40px] py-[14px] rounded-full text-[14px] md:text-[16px] font-semibold uppercase hover:transform hover:-translate-y-1 transition-all duration-200 hover:shadow-lg w-[90%] sm:w-auto">
-              Learn our services
-            </button>
+            <ParticleButton 
+              successDuration={1000} 
+              variant="default"
+              className="bg-white text-black px-[40px] py-[14px] rounded-full text-[14px] md:text-[16px] font-semibold uppercase hover:transform hover:-translate-y-1 transition-all duration-200 hover:shadow-lg w-[90%] sm:w-auto gap-2"
+            >
+              LEARN OUR SERVICES
+            </ParticleButton>
           </Link>
         </section>
 

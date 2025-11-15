@@ -168,20 +168,20 @@ const ServiceCard = ({ icon, title, price, features }: ServiceCardProps) => {
           inactiveZone={0.01}
           borderWidth={3}
         />
-        <div className="relative flex h-full flex-col justify-between gap-6 overflow-hidden rounded-xl border-[0.75px] bg-background p-6 shadow-sm dark:shadow-[0px_0px_27px_0px_rgba(45,45,45,0.3)] md:p-6">
+        <div className="relative flex h-full flex-col justify-between gap-6 overflow-hidden rounded-xl border-[0.75px] bg-black p-6 shadow-sm dark:shadow-[0px_0px_27px_0px_rgba(45,45,45,0.3)] md:p-6">
           <div className="relative flex flex-1 flex-col gap-4">
             <div className="flex flex-col sm:flex-row justify-between items-start gap-4">
               <div className="flex items-start gap-3">
                 <div className="w-fit rounded-lg border-[0.75px] border-border bg-muted p-2">
                   {icon}
                 </div>
-                <h3 className="pt-0.5 text-xl leading-[1.375rem] font-semibold font-sans tracking-[-0.04em] md:text-2xl md:leading-[1.875rem] text-balance text-foreground">
+                <h3 className="pt-0.5 text-xl leading-[1.375rem] font-semibold font-sans tracking-[-0.04em] md:text-2xl md:leading-[1.875rem] text-balance text-white">
                   {title}
                 </h3>
               </div>
-              <span className="text-[24px] md:text-[28px] font-bold text-foreground whitespace-nowrap">{price}</span>
+              <span className="text-[24px] md:text-[28px] font-bold text-white whitespace-nowrap">{price}</span>
             </div>
-            <ul className="text-[14px] md:text-[16px] text-muted-foreground space-y-2">
+            <ul className="text-[14px] md:text-[16px] text-white space-y-2">
               {features.map((feature, index) => (
                 <li key={index}>{feature}</li>
               ))}
